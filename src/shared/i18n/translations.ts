@@ -1,0 +1,85 @@
+import type { Language } from '../types/familyTree'
+
+type Dictionary = Record<string, string>
+
+const ru: Dictionary = {
+  navViewer: 'Просмотр древа',
+  navManagement: 'Настройка персон',
+  viewerTitle: 'Интерактивное генеалогическое древо',
+  viewerSubtitle: 'Панельный режим для навигации по большим семейным структурам',
+  modeTree: 'Древо',
+  modeGraph: 'Граф',
+  search: 'Поиск',
+  searchPlaceholder: 'Имя или фамилия',
+  uploadJson: 'Загрузить JSON',
+  downloadJson: 'Скачать JSON',
+  generateData: 'Сгенерировать 1200 узлов',
+  managementTitle: '',
+  managementSubtitle: '',
+  people: 'Персоны',
+  newPerson: 'Новая персона',
+  savePerson: 'Сохранить',
+  deletePerson: 'Удалить',
+  comments: 'Комментарии',
+  addComment: 'Добавить комментарий',
+  events: 'События',
+  createEvent: 'Создать событие',
+  unknownDeath: 'Причина неизвестной даты смерти',
+  language: 'Язык',
+}
+
+const en: Dictionary = {
+  navViewer: 'Tree Viewer',
+  navManagement: 'Person Management',
+  viewerTitle: 'Interactive Family Tree',
+  viewerSubtitle: 'Panel workspace for navigating large genealogy structures',
+  modeTree: 'Tree',
+  modeGraph: 'Graph',
+  search: 'Search',
+  searchPlaceholder: 'First or last name',
+  uploadJson: 'Upload JSON',
+  downloadJson: 'Download JSON',
+  generateData: 'Generate 1200 nodes',
+  managementTitle: 'People, Relations and Events Editor',
+  managementSubtitle: 'No manual id typing: selection only',
+  people: 'People',
+  newPerson: 'New Person',
+  savePerson: 'Save Person',
+  deletePerson: 'Delete Person',
+  comments: 'Comments',
+  addComment: 'Add comment',
+  events: 'Events',
+  createEvent: 'Create Event',
+  unknownDeath: 'Death date unknown reason',
+  language: 'Language',
+}
+
+const jp: Dictionary = {
+  navViewer: '家系図ビューア',
+  navManagement: '人物設定',
+  viewerTitle: 'インタラクティブ家系図',
+  viewerSubtitle: '大規模系譜のためのパネル型ワークスペース',
+  modeTree: 'ツリー',
+  modeGraph: 'グラフ',
+  search: '検索',
+  searchPlaceholder: '名前または姓',
+  uploadJson: 'JSON読込',
+  downloadJson: 'JSON保存',
+  generateData: '1200ノード生成',
+  managementTitle: '人物・関係・イベント編集',
+  managementSubtitle: 'ID手入力なし、選択フォームのみ',
+  people: '人物',
+  newPerson: '新規人物',
+  savePerson: '保存',
+  deletePerson: '削除',
+  comments: 'コメント',
+  addComment: 'コメント追加',
+  events: 'イベント',
+  createEvent: 'イベント作成',
+  unknownDeath: '死亡日不明の理由',
+  language: '言語',
+}
+
+const dictionary: Record<Language, Dictionary> = { ru, en, jp }
+
+export const t = (lang: Language, key: string) => dictionary[lang][key] ?? key
